@@ -7,9 +7,7 @@
     "20:00|Court 5",
     "20:00|Court 6",
     "20:00|Court 7",
-    "21:00|Court 4",
-    "22:00|Court 3",
-    "22:00|Court 4"
+    "22:00|Court 3"
   ],
   "2026-12-14": [
     "06:00|Court 1 (single)",
@@ -25,10 +23,8 @@
     "13:00|Court 3",
     "14:00|Court 1 (single)",
     "14:00|Court 4",
-    "21:00|Court 4",
     "22:00|Court 1 (single)",
     "22:00|Court 2",
-    "22:00|Court 3",
-    "22:00|Court 4"
+    "22:00|Court 3"
   ]
 }
