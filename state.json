@@ -1,5 +1,12 @@
 {
   "2026-12-27": [
+    "10:00|Court 2",
+    "11:00|Court 4",
+    "12:00|Court 5",
+    "13:00|Court 5",
+    "14:00|Court 6",
+    "15:00|Court 6",
+    "16:00|Court 6",
     "21:00|Court 1 (single)",
     "21:00|Court 3",
     "22:00|Court 1 (single)",
@@ -7,5 +14,22 @@
     "22:00|Court 3",
     "22:00|Court 4"
   ],
-  "2026-12-28": []
+  "2026-12-28": [
+    "06:00|Court 1 (single)",
+    "06:00|Court 2",
+    "06:00|Court 3",
+    "11:00|Court 7",
+    "14:00|Court 1 (single)",
+    "14:00|Court 2",
+    "14:00|Court 3",
+    "14:00|Court 4",
+    "15:00|Court 1 (single)",
+    "15:00|Court 2",
+    "16:00|Court 2",
+    "21:00|Court 2",
+    "22:00|Court 1 (single)",
+    "22:00|Court 2",
+    "22:00|Court 3",
+    "22:00|Court 4"
+  ]
 }
